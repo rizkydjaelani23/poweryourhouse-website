@@ -10,6 +10,118 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "furniture-size-guide-shopify-will-it-fit",
+    title: "Will It Fit? How to Build a Furniture Size Guide for Your Shopify Store",
+    description: "Size doubts stop furniture sales and cause expensive returns. Here's how to add clear dimensions, access measurements and a simple fit checklist to your Shopify product pages.",
+    date: "2027-01-01",
+    category: "Shopify Tips",
+    readTime: 5,
+    content: `
+      <p>A customer who loves your sofa still has two questions before they pay: will it fit in the room, and will it get through the front door? If your product page does not answer both, some shoppers will leave to measure up and never come back. Others will order anyway and find out on delivery day. A good size guide deals with both problems, and you can build one in Shopify without custom development.</p>
+
+      <h2>List the measurements people actually need</h2>
+      <p>Width, depth and height are the minimum. Most furniture needs a few more, depending on the product:</p>
+      <ul>
+        <li><strong>Sofas and armchairs:</strong> seat height, seat depth, arm height, and the depth when fully reclined or opened out as a bed.</li>
+        <li><strong>Beds:</strong> overall frame size as well as mattress size, headboard height, and under-bed clearance.</li>
+        <li><strong>Ottoman beds:</strong> the height when open, which matters in rooms with sloping ceilings.</li>
+        <li><strong>Dining tables:</strong> the space between the legs, which decides how many chairs fit, and the extended length.</li>
+        <li><strong>Wardrobes and drawers:</strong> internal dimensions, and the floor space needed to open doors and drawers.</li>
+      </ul>
+      <p>Bed frames deserve special care. Many shoppers assume a king size bed is the same size as a king size mattress. State both figures next to each other so nobody has to guess.</p>
+
+      <h2>Add access measurements</h2>
+      <p>A sofa can suit the living room perfectly and still get stuck in the hallway. For every large item, publish the size of the biggest packaged box or section, its weight, and whether legs, arms or headboards come off. If the item arrives in several parts, say how many. This information often sits with your supplier or warehouse team and never reaches the website, so ask for it.</p>
+
+      <h2>Store the data in metafields</h2>
+      <p>Typing dimensions into each product description leads to gaps and inconsistent formats. Use Shopify metafields instead:</p>
+      <ol>
+        <li>In your Shopify admin, open Settings and find the custom data section for products.</li>
+        <li>Create a definition for each measurement, using the dimension type so that units are stored properly.</li>
+        <li>Fill in the values for your products. The bulk editor is the quickest way to handle a large range.</li>
+        <li>In the theme editor, add a block to your product template and connect it to those metafields.</li>
+      </ol>
+      <p>If a measurement changes between sizes, such as double and king, set the metafields at variant level. Check that your theme updates the figures when a customer switches size, because not every theme does this by default.</p>
+
+      <h2>Show the size as well as stating it</h2>
+      <p>Numbers alone are hard to picture. Add a simple line drawing with the measurements marked on it, and place it among the product images rather than at the bottom of the page. Include at least one room photo with familiar objects nearby, such as a side table, a lamp or a person sitting down. Shoppers use these to judge scale.</p>
+
+      <h2>Give customers a measuring checklist</h2>
+      <p>Create one short page that applies to your whole range and link to it from every product. Keep it practical:</p>
+      <ul>
+        <li>Mark the furniture's footprint on the floor with masking tape and walk around it.</li>
+        <li>Check that doors, drawers and radiators are still usable.</li>
+        <li>Measure the width and height of every doorway on the route, not just the front door.</li>
+        <li>Measure stairs, landings, lifts and tight corners, including the ceiling height above the turn.</li>
+        <li>Compare those figures with the packaged size, not the assembled size.</li>
+      </ul>
+
+      <h2>Put it where the decision happens</h2>
+      <p>A size guide hidden in the footer will not help much. Place the key dimensions close to the size selector and the add to cart button, with a link to the full details. Test the page on your phone too. Wide measurement tables often run off the side of a small screen, so a simple two-column list is usually safer.</p>
+
+      <h2>Use customer questions to fill the gaps</h2>
+      <p>Search your inbox and live chat for words like "fit", "measure", "doorway" and "height". Each repeated question points to something missing from a product page. Then check your returns for size-related reasons and fix those products first.</p>
+
+      <h2>Your action step</h2>
+      <p>Pick your five bestselling products today and open each one on your phone. Check whether you can find the overall size, the packaged size and the main functional measurement within ten seconds. Fix whatever is missing on those five, then use the same layout for the rest of your range.</p>
+    `,
+  },
+  {
+    slug: "january-sale-strategy-furniture-shopify-stores",
+    title: "January Sale Strategy for Furniture Shopify Stores: Protect Margin and Move Stock",
+    description: "January is one of the biggest furniture sale periods of the year. Here's how to plan a Shopify January sale that clears slow lines without training customers to wait for discounts.",
+    date: "2026-12-17",
+    category: "Ecommerce Strategy",
+    readTime: 6,
+    content: `
+      <p>Christmas spending is over, but furniture shoppers are not done. January is when people reassess their homes, use leftover holiday time off to plan changes, and go looking for a deal. For furniture merchants it is a major sales window, and also an easy one to get wrong by discounting everything and giving away margin you did not need to give away. Here is a practical plan you can set up in December.</p>
+
+      <h2>Decide what the sale is for</h2>
+      <p>Before touching a discount code, pick one primary goal. The three common ones pull in different directions:</p>
+      <ul>
+        <li><strong>Clear slow stock:</strong> discount the lines that have sat for 90+ days, and leave bestsellers alone.</li>
+        <li><strong>Win new customers:</strong> use a modest sitewide offer and focus on acquisition cost.</li>
+        <li><strong>Lift average order value:</strong> offer a tiered saving, such as a set amount off when two or more items are in the basket.</li>
+      </ul>
+      <p>A sale with no goal usually ends up as a blanket percentage off, which is the most expensive option.</p>
+
+      <h2>Work out your real discount ceiling</h2>
+      <p>Take your landed cost, delivery cost, payment fees, and expected returns rate for each product. The gap between that and the selling price is what you can afford to give. Many furniture lines can handle 10-15% comfortably, while a 30% discount on a made-to-order sofa may leave you working for free. Write the ceiling per collection in a spreadsheet and stick to it.</p>
+
+      <h2>Use tiers rather than one big number</h2>
+      <p>"Up to 40% off" banners attract clicks but disappoint when shoppers find the deal applies to one dusty footstool. Tiered offers are clearer and protect margin:</p>
+      <ol>
+        <li>Clearance lines: deeper discount, clearly labelled "while stocks last".</li>
+        <li>Core range: a modest percentage or a free delivery upgrade.</li>
+        <li>Bestsellers: no discount, but a free accessory or a longer guarantee.</li>
+      </ol>
+      <p>Free delivery or a free cushion set often feels more valuable to the customer than it costs you.</p>
+
+      <h2>Make the sale easy to shop</h2>
+      <p>Create a dedicated Sale collection in Shopify and keep it tidy. Use automatic collection rules based on a tag such as <strong>jan-sale</strong> so products appear and disappear without manual work. Show the original price struck through, and put the saving in pounds or dollars as well as percent, since larger furniture prices make the actual amount more persuasive.</p>
+
+      <h2>Show the colours you actually have</h2>
+      <p>Sale shoppers compare quickly and leave quickly. If a sofa shows one colour and three others exist only as small swatches, many will assume the rest are unavailable and go elsewhere. Showing every fabric option on the product page keeps them engaged. If reshooting for each colour is not realistic mid-January, <strong>Image Colour Remake</strong> can generate the extra colour images from one existing photo, so your sale pages show the full range without a photoshoot.</p>
+
+      <h2>Build the countdown before it starts</h2>
+      <ul>
+        <li><strong>Mid-December:</strong> email your list a "sale preview" and offer early access to subscribers. This rewards your best customers and gives you early sales data.</li>
+        <li><strong>Boxing Day to 1 January:</strong> launch publicly with a homepage banner, announcement bar and email.</li>
+        <li><strong>Mid-January:</strong> send a "last chance" reminder with a real deadline.</li>
+        <li><strong>End of January:</strong> end the sale on time. Extending it teaches shoppers that deadlines are not real.</li>
+      </ul>
+
+      <h2>Watch delivery promises</h2>
+      <p>Sale volume can strain lead times. If made-to-order items now take six weeks, say so on the product page and at checkout. Late deliveries after a discounted purchase are a fast route to refund requests and bad reviews. If you can, hold back a little margin to cover a delivery slot or two of extra capacity.</p>
+
+      <h2>Review the results</h2>
+      <p>In early February, compare the sale against your goal. Look at units sold per collection, margin after discount, returns, and how many first-time buyers came back. Keep what worked and note what you would change next year.</p>
+
+      <h2>Your action step</h2>
+      <p>This week, list your ten slowest-moving products, set a margin-safe discount for each, and tag them <strong>jan-sale</strong>. That single list is the core of a sale that clears stock without discounting your bestsellers.</p>
+    `,
+  },
+  {
     slug: "winter-bedroom-refresh-furniture-shopify-stores",
     title: "Winter Bedroom Refresh: A Seasonal Playbook for Furniture Shopify Stores",
     description: "Winter drives a genuine spike in bedroom furniture searches. Here's how furniture Shopify stores can merchandise, market and colour-match for the seasonal opportunity.",
